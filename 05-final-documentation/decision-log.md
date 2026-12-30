@@ -58,3 +58,7 @@ Every real decision point: what was decided, the evidence behind it, and what wa
 
 **Normalised scores by the weight actually used.** Charts now differ in how many measurements they publish (chest only, up to chest/waist/hip). Summing weighted differences made one-measurement charts look twice as good; dividing by the weight used makes them comparable. Full charts score exactly as before.
 
+---
+
+**Launched as a static website, and designed around retention.** A size converter teaches itself away: after a few uses, people remember their sizes. The site answers that three ways: it asks for the product's cut (harder to memorise than one size per brand), keeps a saved wardrobe, and asks "How did it fit?" after a purchase. Each answer joins the visitor's wardrobe and is sent anonymously to a Google Sheet, which becomes FitMatch's real-world accuracy data. Chose a static site (engine ported to JavaScript) over hosting Flask, because it's free, never sleeps, and has nothing to maintain. A test runs both engines on 3,000 random wardrobes so they can't drift apart.
+
